@@ -172,7 +172,7 @@ export function PaymentStep({ onBack }: { onBack: () => void }) {
         <Button type="button" size="pill" variant="outline" onClick={onBack} disabled={busy} className="sm:w-40">
           Voltar
         </Button>
-        <Button type="button" size="pill" onClick={pay} disabled={busy} className="flex-1" aria-live="polite">
+        <Button type="button" size="pill" onClick={pay} disabled={busy} className="sm:flex-1" aria-live="polite">
           {busy ? (
             <>
               <Loader2 className="animate-spin" aria-hidden /> Conectando ao ambiente seguro...
@@ -338,7 +338,7 @@ function CardInitiated({ last4, installments, total }: { last4: string; installm
       <div className="flex flex-col gap-3 sm:flex-row-reverse">
         <Button
           size="pill"
-          className="flex-1"
+          className="sm:flex-1"
           disabled={confirming}
           onClick={() => {
             setConfirming(true);
@@ -351,7 +351,7 @@ function CardInitiated({ last4, installments, total }: { last4: string; installm
         <Button
           size="pill"
           variant="outline"
-          className="flex-1"
+          className="sm:flex-1"
           disabled={confirming}
           onClick={() => cancelPayment("A autenticação no banco emissor foi cancelada.")}
         >

@@ -74,7 +74,7 @@ export function CustomerForm({
             Voltar
           </Button>
         )}
-        <Button type="submit" size="pill" className="flex-1">
+        <Button type="submit" size="pill" className="sm:flex-1">
           Continuar para pagamento
         </Button>
       </div>
