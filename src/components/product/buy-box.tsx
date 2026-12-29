@@ -39,7 +39,7 @@ export function BuyBox() {
 
       <div className="flex flex-col gap-3">
         <div className="flex items-start justify-between gap-4">
-          <h1 className="text-3xl font-semibold md:text-4xl">{PRODUCT.name}</h1>
+          <h1 className="text-2xl font-semibold sm:text-3xl lg:text-4xl">{PRODUCT.name}</h1>
           <div className="flex gap-1">
             <button type="button" aria-label="Compartilhar" className="grid size-9 place-items-center rounded-full border border-border hover:bg-muted">
               <Share2 className="size-4" strokeWidth={1.5} />
@@ -111,7 +111,7 @@ export function BuyBox() {
             Ver guia de tamanhos
           </a>
         </legend>
-        <div className="grid grid-cols-4 gap-2 sm:grid-cols-8">
+        <div className="grid grid-cols-4 gap-2 sm:grid-cols-8 md:grid-cols-4 lg:grid-cols-8">
           {SIZES.map((s) => (
             <button
               key={s.id}
@@ -141,7 +141,7 @@ export function BuyBox() {
         )}
       </fieldset>
 
-      <div className="grid gap-3 sm:grid-cols-2">
+      <div className="grid gap-3 sm:grid-cols-2 md:grid-cols-1 lg:grid-cols-2">
         <Button size="pill" onClick={() => add() && openCheckout()}>
           Finalizar compra
         </Button>
@@ -174,7 +174,7 @@ function PairItWith() {
           Subtotal da sacola: {formatBRL(subtotal)}
         </span>
       </div>
-      <ul className="flex snap-x gap-3 overflow-x-auto pb-1">
+      <ul className="-mx-4 flex snap-x gap-3 overflow-x-auto scroll-px-4 px-4 pb-1 [scrollbar-width:none] md:mx-0 md:scroll-px-0 md:px-0">
         {CROSS_SELL.map((p) => (
           <li key={p.id} className="flex w-44 shrink-0 snap-start flex-col gap-2 rounded-lg border border-border p-2">
             <div className="relative aspect-[3/4] overflow-hidden rounded-md bg-stone">

@@ -12,7 +12,7 @@ export default function Home() {
     <>
       <Header />
       <main className="flex-1 pt-16">
-        <section className="mx-auto grid max-w-7xl gap-10 px-4 py-8 md:px-8 lg:grid-cols-[55fr_45fr] lg:gap-14 lg:py-12">
+        <section className="mx-auto grid max-w-7xl grid-cols-1 gap-8 px-4 py-6 md:grid-cols-2 md:gap-8 md:px-8 md:py-8 lg:grid-cols-[minmax(0,55fr)_minmax(0,45fr)] lg:gap-14 lg:py-12">
           <Gallery />
           <BuyBox />
         </section>

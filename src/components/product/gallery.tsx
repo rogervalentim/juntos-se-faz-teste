@@ -21,18 +21,18 @@ export function Gallery() {
   const color = COLORS.find((c) => c.id === colorId) ?? COLORS[0];
 
   return (
-    <div className="flex flex-col gap-3">
+    <div className="flex flex-col gap-3 md:sticky md:top-24 md:self-start">
       <div className="relative aspect-[4/5] overflow-hidden rounded-lg bg-stone">
         <FramedImage
           key={`${color.id}-${active}`}
           src={color.image}
           alt={`Colete Eco Tech ${color.name} — ${VIEWS[active].label}`}
           framing={VIEWS[active]}
-          sizes={`(min-width: 1024px) ${Math.round(55 * VIEWS[active].zoom)}vw, ${Math.round(100 * VIEWS[active].zoom)}vw`}
+          sizes={`(min-width: 768px) ${Math.round(55 * VIEWS[active].zoom)}vw, ${Math.round(100 * VIEWS[active].zoom)}vw`}
           priority={active === 0}
         />
       </div>
-      <div className="grid grid-cols-5 gap-3">
+      <div className="grid grid-cols-5 gap-2 sm:gap-3">
         {VIEWS.map((view, i) => (
           <button
             key={view.label}
