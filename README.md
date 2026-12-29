@@ -2,6 +2,8 @@
 
 Desafio técnico de Front-end Júnior. Um e-commerce minimalista para a marca fictícia **BRUMA** (visual editorial escandinavo/utilitário): a página do **Colete Eco Tech** com seleção de cor e tamanho, venda cruzada e um checkout completo que roda **100% no navegador**, com pagamento pela **Juntos Se Faz** em modo sandbox.
 
+**Deploy:** https://juntos-se-faz-teste.vercel.app/
+
 **Objetivo:** mostrar fidelidade visual ao layout, um formulário de checkout bem validado e uma máquina de estados de pagamento clara, tudo sem back-end.
 
 ## Stack
