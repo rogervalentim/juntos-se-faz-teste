@@ -10,9 +10,9 @@ const GUARANTEES = [
 export function Guarantees() {
   return (
     <section aria-label="Garantias" className="border-y border-border">
-      <div className="mx-auto grid max-w-7xl divide-y divide-border px-4 md:grid-cols-3 md:divide-x md:divide-y-0 md:px-8">
+      <div className="mx-auto grid max-w-7xl divide-y divide-border px-4 sm:grid-cols-3 sm:divide-x sm:divide-y-0 md:px-8">
         {GUARANTEES.map(({ icon: Icon, title, text }) => (
-          <div key={title} className="flex items-center gap-4 py-6 md:justify-center md:px-6">
+          <div key={title} className="flex items-center gap-4 py-4 sm:flex-col sm:gap-2 sm:px-3 sm:py-6 sm:text-center lg:flex-row lg:justify-center lg:gap-4 lg:px-6 lg:text-left">
             <Icon className="size-6 shrink-0" strokeWidth={1.25} aria-hidden />
             <div>
               <p className="text-sm font-medium">{title}</p>
@@ -48,9 +48,9 @@ const REVIEWS = [
 
 export function Reviews() {
   return (
-    <section id="reviews" aria-labelledby="reviews-title" className="mx-auto max-w-7xl px-4 py-20 md:px-8">
+    <section id="reviews" aria-labelledby="reviews-title" className="mx-auto max-w-7xl px-4 py-14 md:px-8 md:py-20">
       <h2 id="reviews-title" className="mb-8 text-2xl font-semibold md:text-3xl">Avaliações de clientes</h2>
-      <div className="grid gap-10 md:grid-cols-[320px_1fr]">
+      <div className="grid gap-10 lg:grid-cols-[320px_1fr]">
         <div>
           <p className="text-5xl font-semibold tabular-nums">4,87</p>
           <p className="mt-1 text-sm text-muted-foreground">de 5 · 909 avaliações</p>
@@ -117,7 +117,7 @@ const FAQ = [
 
 export function Faq() {
   return (
-    <section id="faq" aria-labelledby="faq-title" className="mx-auto w-full max-w-3xl px-4 py-20 md:px-8">
+    <section id="faq" aria-labelledby="faq-title" className="mx-auto w-full max-w-3xl px-4 py-14 md:px-8 md:py-20">
       <h2 id="faq-title" className="mb-6 text-2xl font-semibold md:text-3xl">Perguntas frequentes</h2>
       <Accordion className="border-t border-border">
         {FAQ.map(({ q, a }) => (

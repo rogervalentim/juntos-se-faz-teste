@@ -5,8 +5,8 @@ export function FeatureBento({ data }: { data: ProductFeatureBentoData }) {
   const { hero, left, right } = data.materials;
 
   return (
-    <section aria-labelledby="features-title" className="mx-auto max-w-7xl px-4 py-20 md:px-8">
-      <h2 id="features-title" className="mb-8 text-2xl font-semibold md:text-3xl">
+    <section aria-labelledby="features-title" className="mx-auto max-w-7xl px-4 py-14 md:px-8 md:py-20">
+      <h2 id="features-title" className="mb-6 text-2xl md:mb-8 font-semibold md:text-3xl">
         {data.title}
       </h2>
 
@@ -14,7 +14,7 @@ export function FeatureBento({ data }: { data: ProductFeatureBentoData }) {
         {data.cards.map((card) => (
           <article
             key={card.title}
-            className="group relative flex aspect-[4/3] items-end overflow-hidden rounded-2xl bg-[#3b3b3b] lg:aspect-[16/10]"
+            className="group relative flex aspect-square items-end overflow-hidden rounded-2xl bg-[#3b3b3b] sm:aspect-[16/10]"
           >
             <div className="absolute inset-0 transition-transform duration-700 ease-out group-hover:scale-[1.03] motion-reduce:transition-none motion-reduce:group-hover:scale-100">
               <FramedImage
@@ -29,7 +29,7 @@ export function FeatureBento({ data }: { data: ProductFeatureBentoData }) {
               aria-hidden
             />
             <div className="pointer-events-none absolute inset-0 rounded-2xl ring-1 ring-inset ring-white/12" aria-hidden />
-            <div className="relative p-6 md:p-8">
+            <div className="relative p-5 sm:p-6 md:p-8">
               <span className="inline-block rounded-full border border-white/20 bg-black/30 px-2.5 py-1 text-xs font-medium text-white backdrop-blur-sm">
                 {card.eyebrow}
               </span>
